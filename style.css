@@ -1,0 +1,55 @@
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to bottom, #a7e9af, #63b9ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: grey;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+#task-list h2 {
+    background-color: grey;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+#add-task-form {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#task-list {
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.task-card {
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+}
